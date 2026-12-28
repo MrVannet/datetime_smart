@@ -32,10 +32,12 @@ Look at every changed image before you commit it.
 
 ## Screenshots
 
-The images in `screenshots/` are rendered from the example app:
+The images in `screenshots/` are rendered from the real widgets:
 
 ```bash
-cd example && flutter test tool/screenshots_test.dart --update-goldens
+cd example
+flutter test tool/screenshots_test.dart --update-goldens            # example app
+flutter test tool/component_screenshots_test.dart --update-goldens  # README gallery
 ```
 
 ## Test an app that uses this package

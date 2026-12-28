@@ -1,40 +1,16 @@
 // Renders the example app into ../screenshots. From example/, run:
 // flutter test tool/screenshots_test.dart --update-goldens
-import 'dart:io';
-
 import 'package:datetime_smart/datetime_smart.dart';
 import 'package:example/app/app_section.dart';
 import 'package:example/app/app_settings.dart';
 import 'package:example/app/example_app.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 
-Future<void> _loadFont(String family, List<String> files) async {
-  final loader = FontLoader(family);
-  for (final file in files) {
-    final bytes = File('../test/fonts/$file').readAsBytesSync();
-    loader.addFont(Future.value(ByteData.sublistView(bytes)));
-  }
-  await loader.load();
-}
+import 'screenshot_support.dart';
 
 void main() {
-  setUpAll(() async {
-    await _loadFont('Roboto', [
-      for (final file in Directory('../test/fonts').listSync())
-        if (file.uri.pathSegments.last.startsWith('Roboto') &&
-            file.path.endsWith('.ttf'))
-          file.uri.pathSegments.last,
-    ]);
-    await _loadFont('NotoSansKhmer', ['NotoSansKhmer.ttf']);
-    for (final file in Directory('../test/fonts').listSync()) {
-      final name = file.uri.pathSegments.last;
-      if (name.startsWith('MaterialIcons') && !name.endsWith('.txt')) {
-        await _loadFont('MaterialIcons', [name]);
-      }
-    }
-  });
+  setUpAll(loadScreenshotFonts);
 
   const desktop = Size(1280, 860);
   const phone = Size(412, 860);

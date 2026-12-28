@@ -5,11 +5,7 @@
 Date, time and calendar widgets for Flutter, with ten visual styles, English
 and Khmer, IANA timezones and calendar-safe date utilities.
 
-![Home screen of the example app](https://raw.githubusercontent.com/MrVannet/datetime_smart/main/screenshots/home.png)
-
-| Time picker | Range picker | Khmer | OLED |
-| --- | --- | --- | --- |
-| ![Time picker](https://raw.githubusercontent.com/MrVannet/datetime_smart/main/screenshots/phone_time_picker.png) | ![Range picker](https://raw.githubusercontent.com/MrVannet/datetime_smart/main/screenshots/phone_range.png) | ![Khmer calendars](https://raw.githubusercontent.com/MrVannet/datetime_smart/main/screenshots/phone_khmer.png) | ![OLED countdowns](https://raw.githubusercontent.com/MrVannet/datetime_smart/main/screenshots/phone_countdown.png) |
+![Home screen of the example app](screenshots/home.png)
 
 ## Features
 
@@ -27,6 +23,71 @@ and Khmer, IANA timezones and calendar-safe date utilities.
   days, Unix and ISO 8601 timestamps, recurrence rules.
 - **Accessibility**: screen reader labels, keyboard navigation, large text,
   high contrast, reduced motion, right-to-left layout.
+
+## Gallery
+
+Every image is rendered from the real widgets.
+
+### Styles
+
+The same `SmartDatePicker` in each style.
+`adaptive` picks Cupertino or Material 3 for the platform.
+
+| | | |
+| :---: | :---: | :---: |
+| <img src="screenshots/components/date_liquid_glass.png" width="250" alt="Liquid Glass"><br>Liquid Glass | <img src="screenshots/components/date_glass_dark.png" width="250" alt="Liquid Glass, dark"><br>Liquid Glass, dark | <img src="screenshots/components/date_material3.png" width="250" alt="Material 3"><br>Material 3 |
+| <img src="screenshots/components/date_cupertino.png" width="250" alt="Cupertino"><br>Cupertino | <img src="screenshots/components/date_minimal.png" width="250" alt="Minimal"><br>Minimal | <img src="screenshots/components/date_gradient.png" width="250" alt="Gradient"><br>Gradient |
+| <img src="screenshots/components/date_oled.png" width="250" alt="OLED"><br>OLED | <img src="screenshots/components/date_soft.png" width="250" alt="Soft"><br>Soft | <img src="screenshots/components/date_nordic.png" width="250" alt="Nordic"><br>Nordic |
+| <img src="screenshots/components/date_monochrome.png" width="250" alt="Monochrome"><br>Monochrome | <img src="screenshots/components/date_khmer.png" width="250" alt="Khmer"><br>Khmer |  |
+
+### Date pickers
+
+| | | |
+| :---: | :---: | :---: |
+| <img src="screenshots/components/date_wheel.png" width="250" alt="SmartDatePicker.wheel"><br>`SmartDatePicker.wheel` | <img src="screenshots/components/multi_date.png" width="250" alt="SmartMultiDatePicker"><br>`SmartMultiDatePicker` | <img src="screenshots/components/birthday.png" width="250" alt="SmartBirthdayPicker"><br>`SmartBirthdayPicker` |
+| <img src="screenshots/components/month_picker.png" width="250" alt="SmartMonthPicker"><br>`SmartMonthPicker` | <img src="screenshots/components/year_picker.png" width="250" alt="SmartYearPicker"><br>`SmartYearPicker` | <img src="screenshots/components/recurrence.png" width="250" alt="SmartRecurrencePicker"><br>`SmartRecurrencePicker` |
+
+### Time pickers
+
+| | | |
+| :---: | :---: | :---: |
+| <img src="screenshots/components/time_analog.png" width="250" alt="SmartTimePicker, analog"><br>`SmartTimePicker`, analog | <img src="screenshots/components/time_digital.png" width="250" alt="SmartTimePicker, digital"><br>`SmartTimePicker`, digital | <img src="screenshots/components/time_wheel.png" width="250" alt="SmartTimePicker, wheel"><br>`SmartTimePicker`, wheel |
+| <img src="screenshots/components/time_glass.png" width="250" alt="SmartTimePicker, 24-hour glass"><br>`SmartTimePicker`, 24-hour glass | <img src="screenshots/components/time_slots.png" width="250" alt="SmartTimeSlotPicker"><br>`SmartTimeSlotPicker` | <img src="screenshots/components/duration.png" width="250" alt="SmartDurationPicker"><br>`SmartDurationPicker` |
+
+### Date and time
+
+<img src="screenshots/components/date_time.png" width="760" alt="SmartDateTimePicker">
+
+`SmartDateTimePicker` shows both parts side by side when there is room, and as
+tabs on a phone.
+
+### Ranges
+
+| | | |
+| :---: | :---: | :---: |
+| <img src="screenshots/components/date_range.png" width="250" alt="SmartDateRangePicker"><br>`SmartDateRangePicker` | <img src="screenshots/components/booking.png" width="250" alt="SmartBookingDatePicker"><br>`SmartBookingDatePicker` | <img src="screenshots/components/quick_range.png" width="250" alt="SmartQuickRangePicker"><br>`SmartQuickRangePicker` |
+
+### Calendars
+
+| | | |
+| :---: | :---: | :---: |
+| <img src="screenshots/components/calendar_month.png" width="250" alt="SmartMonthCalendar"><br>`SmartMonthCalendar` | <img src="screenshots/components/calendar_year.png" width="250" alt="SmartYearCalendar"><br>`SmartYearCalendar` | <img src="screenshots/components/agenda.png" width="250" alt="SmartAgendaTimeline"><br>`SmartAgendaTimeline` |
+| <img src="screenshots/components/calendar_week.png" width="250" alt="SmartWeekCalendar"><br>`SmartWeekCalendar` | <img src="screenshots/components/calendar_horizontal.png" width="250" alt="SmartHorizontalCalendar"><br>`SmartHorizontalCalendar` | <img src="screenshots/components/calendar_heatmap.png" width="250" alt="SmartHeatmapCalendar"><br>`SmartHeatmapCalendar` |
+
+### Clocks and timers
+
+| | | |
+| :---: | :---: | :---: |
+| <img src="screenshots/components/clock_analog.png" width="250" alt="SmartClock.analog"><br>`SmartClock.analog` | <img src="screenshots/components/clock_digital.png" width="250" alt="SmartClock.digital"><br>`SmartClock.digital` | <img src="screenshots/components/world_clock.png" width="250" alt="SmartWorldClock"><br>`SmartWorldClock` |
+| <img src="screenshots/components/countdown_circular.png" width="250" alt="SmartCountdown.circular"><br>`SmartCountdown.circular` | <img src="screenshots/components/countdown_flip.png" width="250" alt="SmartCountdown.flip"><br>`SmartCountdown.flip` | <img src="screenshots/components/stopwatch.png" width="250" alt="SmartStopwatch"><br>`SmartStopwatch` |
+| <img src="screenshots/components/pomodoro.png" width="250" alt="SmartPomodoroTimer"><br>`SmartPomodoroTimer` | <img src="screenshots/components/timezone.png" width="250" alt="SmartTimezonePicker"><br>`SmartTimezonePicker` |  |
+
+### Form fields and popups
+
+| | | |
+| :---: | :---: | :---: |
+| <img src="screenshots/components/form_fields.png" width="250" alt="Form fields"><br>Form fields | <img src="screenshots/components/show_bottomSheet.png" width="250" alt="Bottom sheet"><br>Bottom sheet | <img src="screenshots/components/show_dialog.png" width="250" alt="Dialog"><br>Dialog |
+| <img src="screenshots/components/show_popover.png" width="250" alt="Popover"><br>Popover | <img src="screenshots/components/show_fullscreen.png" width="250" alt="Full screen"><br>Full screen |  |
 
 ## Install
 
