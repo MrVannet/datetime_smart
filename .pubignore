@@ -1,0 +1,25 @@
+# Development files that package users do not need.
+/.github/
+/.idea/
+/AGENTS.md
+/CONTRIBUTING.md
+/build/
+/coverage/
+/dart_test.yaml
+/docs/
+/integration_test/
+/pubspec.lock
+/test/
+.dart_tool/
+.DS_Store
+*.iml
+/example/build/
+/example/ios/Flutter/ephemeral/
+/example/macos/Flutter/ephemeral/
+/example/tool/
+/example/integration_test/
+/example/test/
+/screenshots/phone_countdown.png
+/screenshots/phone_home.png
+/screenshots/phone_range.png
+/screenshots/phone_theme.png
