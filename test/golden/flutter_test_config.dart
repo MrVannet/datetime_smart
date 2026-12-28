@@ -4,6 +4,8 @@ import 'dart:io';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 
+import 'tolerant_comparator.dart';
+
 /// Loads bundled fonts so goldens do not depend on the machine's fonts.
 Future<void> testExecutable(FutureOr<void> Function() testMain) async {
   TestWidgetsFlutterBinding.ensureInitialized();
@@ -22,5 +24,10 @@ Future<void> testExecutable(FutureOr<void> Function() testMain) async {
   await (FontLoader(
     'MaterialIcons',
   )..addFont(read('MaterialIcons-Regular.otf'))).load();
+  if (goldenFileComparator case final LocalFileComparator local) {
+    goldenFileComparator = TolerantComparator(
+      local.basedir.resolve('golden_test.dart'),
+    );
+  }
   await testMain();
 }

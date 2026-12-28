@@ -20,8 +20,9 @@ cd example && flutter test integration_test -d <device>
 ## Goldens
 
 The images were rendered on macOS with Flutter 3.47.5. Other systems and versions
-draw text slightly differently, so CI compares them on macOS only. After an
-intended change:
+draw text slightly differently, so CI compares them on macOS only. The comparison
+ignores faint differences on the edges of text; the limits are in
+`test/golden/tolerant_comparator.dart`. After an intended change:
 
 ```bash
 flutter test test/golden --update-goldens

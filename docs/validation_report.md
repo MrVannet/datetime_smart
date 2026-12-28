@@ -25,11 +25,11 @@ utilities and controllers folders are at 100%; timezone is at 98.9%.
 | iOS | Simulator, debug | All 5 integration journeys passed on an iPad mini simulator (iOS 27.0) |
 | Web | Release | Not run |
 | macOS | Release | 3 of 5 journeys passed; one failed because of an error in the test, since fixed, and one was cut short. Not repeated. |
-| Windows | Not built | Not run |
-| Linux | Not built | Not run |
+| Windows | Release, in CI | Not run |
+| Linux | Release, in CI | Not run |
 
-Windows and Linux need their own build machines. The CI workflow covers both but
-has not run yet.
+CI builds all six platforms. Golden tests ignore faint differences on the edges of
+text, because machines draw it slightly differently. See [Testing](testing.md).
 
 ## Not checked
 
