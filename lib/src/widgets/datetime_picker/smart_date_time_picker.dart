@@ -1,5 +1,5 @@
 import 'package:clock/clock.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../animations/smart_transitions.dart';
 import '../../constants/smart_defaults.dart';

@@ -3,9 +3,9 @@ import 'package:example/app/app_section.dart';
 import 'package:example/app/app_settings.dart';
 import 'package:example/app/example_app.dart';
 import 'package:example/widgets/catalog.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 
 void main() {
   void setSize(WidgetTester tester, Size size) {

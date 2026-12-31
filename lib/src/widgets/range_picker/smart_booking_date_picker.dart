@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../constants/smart_defaults.dart';
 import '../../controllers/smart_calendar_controller.dart';

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart' show TimeOfDay;
+import 'package:material_ui/material_ui.dart' show TimeOfDay;
 
 /// Time-of-day helpers shared by the time pickers.
 abstract final class SmartTimeMath {
