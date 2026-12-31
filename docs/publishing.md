@@ -35,8 +35,8 @@ For maintainers. CI never publishes.
 6. Tag the commit:
 
    ```bash
-   git tag v0.0.1
-   git push origin v0.0.1
+   git tag v0.1.0
+   git push origin v0.1.0
    ```
 
 **Publishing cannot be undone.** A version can be retracted within seven days,

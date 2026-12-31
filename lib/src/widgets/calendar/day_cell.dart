@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../models/smart_calendar_event.dart';
 import '../common/smart_scope.dart';

@@ -1,3 +1,10 @@
+## 0.1.0
+
+- **Breaking:** uses the Material library from `package:material_ui` instead of
+  `package:flutter/material.dart`, which is deprecated since Flutter 3.50. The widgets
+  now follow the theme of apps that use `material_ui`. See the README for apps that do
+  not use it yet.
+
 ## 0.0.1
 
 Initial release.

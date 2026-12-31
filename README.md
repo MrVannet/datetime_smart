@@ -92,16 +92,19 @@ tabs on a phone.
 ## Install
 
 ```bash
-flutter pub add datetime_smart
+flutter pub add datetime_smart material_ui
 ```
 
-Requires Flutter 3.47 or later.
+Requires Flutter 3.47 or later. Colors and themes come from
+[`material_ui`](https://pub.dev/packages/material_ui), the Material library of Flutter
+since version 3.50. If your app still imports `package:flutter/material.dart`, migrate
+it with `dart fix --apply --code=migrate_design_widgets`.
 
 ## Quick start
 
 ```dart
 import 'package:datetime_smart/datetime_smart.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 void main() => runApp(
   MaterialApp(
@@ -234,7 +237,7 @@ MaterialApp(
 )
 ```
 
-`GlobalMaterialLocalizations` comes from `flutter_localizations`.
+`GlobalMaterialLocalizations` comes from `material_ui`.
 
 ## Platforms
 

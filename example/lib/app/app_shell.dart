@@ -1,5 +1,5 @@
 import 'package:datetime_smart/datetime_smart.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../screens/about_screen.dart';
 import '../screens/animation_gallery_screen.dart';

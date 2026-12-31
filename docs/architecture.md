@@ -50,6 +50,6 @@ which is why each style works for each component.
 | Package | Why |
 | --- | --- |
 | `clock` | Controllable time in tests |
-| `flutter_localizations` | Material and Cupertino strings |
+| `material_ui`, `cupertino_ui` | Material and Cupertino widgets, themes and strings |
 | `intl` | Month and weekday names of other languages |
 | `timezone` | IANA database |

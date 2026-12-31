@@ -1,7 +1,7 @@
 import 'package:clock/clock.dart';
 import 'package:datetime_smart/datetime_smart.dart';
-import 'package:flutter/material.dart' show TimeOfDay;
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart' show TimeOfDay;
 
 void main() {
   group('business days', () {

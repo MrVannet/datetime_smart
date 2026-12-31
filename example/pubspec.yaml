@@ -12,8 +12,7 @@ dependencies:
     path: ../
   flutter:
     sdk: flutter
-  flutter_localizations:
-    sdk: flutter
+  material_ui: ^1.1.0
 
 dev_dependencies:
   clock: ^1.1.2

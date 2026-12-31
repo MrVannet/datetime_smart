@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../controllers/smart_calendar_controller.dart';
 import '../../enums/smart_enums.dart';
